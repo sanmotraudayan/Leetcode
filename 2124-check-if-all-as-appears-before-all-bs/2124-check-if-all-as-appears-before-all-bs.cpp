@@ -2,11 +2,12 @@ class Solution {
 public:
     bool checkString(string s) {
         bool found = false;
-        for (char i:s) {
-            if (i == 'b')
+        int n = s.length();
+        for (int i = 0 ;i<n;i++) {
+            if (s[i] == 'b')
                 found = true;
 
-            if (i == 'a' && found)
+            if (s[i] == 'a' && found)
                 return false;
         }
 
