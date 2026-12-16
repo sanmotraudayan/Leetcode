@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanmotraudayan/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0058-length-of-last-word](https://github.com/sanmotraudayan/Leetcode/tree/master/0058-length-of-last-word) |
 | [1844-replace-all-digits-with-characters](https://github.com/sanmotraudayan/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sanmotraudayan/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sanmotraudayan/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
