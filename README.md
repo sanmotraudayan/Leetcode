@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/sanmotraudayan/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sanmotraudayan/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/sanmotraudayan/Leetcode/tree/master/0704-binary-search) |
+| [0905-sort-array-by-parity](https://github.com/sanmotraudayan/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sanmotraudayan/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/sanmotraudayan/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sanmotraudayan/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/sanmotraudayan/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/sanmotraudayan/Leetcode/tree/master/0283-move-zeroes) |
 | [0633-sum-of-square-numbers](https://github.com/sanmotraudayan/Leetcode/tree/master/0633-sum-of-square-numbers) |
+| [0905-sort-array-by-parity](https://github.com/sanmotraudayan/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sanmotraudayan/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sanmotraudayan/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/sanmotraudayan/Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sanmotraudayan/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/sanmotraudayan/Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/sanmotraudayan/Leetcode/tree/master/0229-majority-element-ii) |
+| [0905-sort-array-by-parity](https://github.com/sanmotraudayan/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sanmotraudayan/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3731-find-missing-elements](https://github.com/sanmotraudayan/Leetcode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sanmotraudayan/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
