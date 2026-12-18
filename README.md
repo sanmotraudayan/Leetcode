@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/sanmotraudayan/Leetcode/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/sanmotraudayan/Leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/sanmotraudayan/Leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/sanmotraudayan/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/sanmotraudayan/Leetcode/tree/master/0189-rotate-array) |
 | [0633-sum-of-square-numbers](https://github.com/sanmotraudayan/Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sanmotraudayan/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/sanmotraudayan/Leetcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/sanmotraudayan/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/sanmotraudayan/Leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanmotraudayan/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/sanmotraudayan/Leetcode/tree/master/0152-maximum-product-subarray) |
@@ -373,4 +375,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanmotraudayan/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/sanmotraudayan/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
